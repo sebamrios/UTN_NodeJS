@@ -371,3 +371,5 @@ Crear un programa de gestión de tareas (to-do list) que permita:
 ---
 
 _📧 **Contacto:** Si tienes dudas sobre JavaScript, no dudes en consultar durante la clase o por los canales de comunicación establecidos._
+
+Me falta hacer los ejercicios

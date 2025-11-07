@@ -533,3 +533,5 @@ Crear una aplicación React de gestión de usuarios con las siguientes funcional
 ---
 
 _📧 **Contacto:** Si tienes dudas sobre React, no dudes en consultar durante la clase o por los canales de comunicación establecidos._
+
+Me falta hacer los ejecicios
